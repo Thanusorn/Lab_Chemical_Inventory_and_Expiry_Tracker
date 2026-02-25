@@ -1,0 +1,125 @@
+/* Navbar.module.css */
+.nav {
+  background: #f3f0ff;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #f1f0ff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+/* แถวบน: Logo & User Status */
+.topRow {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1e1b4b;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.2s;
+}
+
+.logo:hover {
+  transform: scale(1.02);
+}
+
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.userName {
+  font-weight: 700;
+  color: #1e1b4b;
+  font-size: 0.95rem;
+}
+
+.roleBadge {
+  display: inline-block;
+  background: #f3f0ff;
+  color: #7c3aed;
+  padding: 2px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: 1px solid #e0d7ff;
+}
+
+.logoutBtn {
+  background: #fee2e2;
+  color: #ef4444;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logoutBtn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+/* แถวล่าง: Navigation Links */
+.bottomRow {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.5rem 2rem 1rem;
+  display: flex;
+  gap: 30px;
+}
+
+.menuLink {
+  text-decoration: none;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 1.3rem;
+  transition: all 0.2s;
+  padding: 5px 0;
+  position: relative;
+}
+
+.menuLink:hover {
+  color: #7c3aed;
+  font-size: 1.4rem;
+}
+
+/* เส้นขีดล่างเวลา Hover แบบ Wix */
+.menuLink::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #7c3aed;
+  transition: width 0.3s;
+}
+
+.menuLink:hover::after {
+  width: 100%;
+}
+
+.loginBtn {
+  background: linear-gradient(135deg, #a855f7 0%, #7c3aed 100%);
+  color: white !important;
+  padding: 8px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(124, 58, 237, 0.2);
+}

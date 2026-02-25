@@ -1,0 +1,43 @@
+// prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ตารางที่ 1: ผู้ใช้งานระบบ (User / Admin)
+
+model User {
+  id        String     @id @default(cuid())
+  username  String     @unique
+  password  String     
+  // ปรับปรุงบทบาท: "user" (ดู), "manager" (เพิ่ม/แก้), "admin" (ทุกอย่าง)
+  role      String     @default("user")
+  chemicals Chemical[] 
+}
+
+// ตารางที่ 2: ข้อมูลสารเคมี (Chemical Record)
+model Chemical {
+  id          String   @id @default(cuid())
+  code        String?
+  name        String   // ชื่อสารเคมี เช่น "Sulfuric Acid"
+  location    String   // สถานที่จัดเก็บ เช่น "ตู้ A1", "ห้องเย็น 2"
+  imageUrl    String?
+  importedAt  DateTime // วันที่นำเข้า
+  expiresAt   DateTime // วันหมดอายุ (เอาไว้ทำแจ้งเตือน)
+  
+  // สถานะเก็บไว้เป็น String เพื่อง่ายต่อการทำ UI (เช่น "Active", "Expired", "Disposed")
+  status      String   @default("Active") 
+
+  // Ownership & RBAC (เชื่อมกับ User)
+  authorId    String
+  author      User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}

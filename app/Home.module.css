@@ -1,0 +1,79 @@
+/* app/Home.module.css */
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(circle at center, #f5f3ff 0%, #ffffff 100%);
+  padding: 2rem;
+}
+
+.iconWrapper {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #1e1b4b;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.highlight {
+  color: #7c3aed; /* สีม่วงหลักแบบหน้า Login */
+}
+
+.description {
+  font-size: 1.25rem;
+  color: #475569;
+  max-width: 600px;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1rem;
+}
+
+.primaryBtn {
+  background: #7c3aed;
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 50px; /* ทรงมนสวยงามแบบปุ่ม BizBud */
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(124, 58, 237, 0.3);
+}
+
+.primaryBtn:hover {
+  background: #6d28d9;
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
+}
+
+.secondaryBtn {
+  background: white;
+  color: #7c3aed;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  border: 2px solid #7c3aed;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.secondaryBtn:hover {
+  background: #f5f3ff;
+}

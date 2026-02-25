@@ -1,0 +1,112 @@
+.container {
+  min-height: 100vh;
+  width: 100%;        /* มั่นใจว่าแผ่เต็มความกว้างหน้าจอ */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f0ff; /* สีม่วงอ่อนตามสไตล์ BizBud */
+  padding: 2rem;      /* เพิ่มระยะห่างขอบเล็กน้อยเผื่อดูในมือถือ */
+  margin: 0;          /* ลบ margin ส่วนเกินออก */
+}
+
+.loginCard {
+  background: white;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(124, 58, 237, 0.1);
+  width: 100%;
+  max-width: 450px;   /* บังคับความกว้างเนื้อหาตรงกลางให้คงที่ */
+  text-align: center;
+  z-index: 1;         /* มั่นใจว่าอยู่เหนือพื้นหลัง */
+}
+
+.iconCircle {
+  width: 80px;
+  height: 80px;
+  background: rgb(124, 58, 237); /* สีม่วงหลัก */
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 1.5rem;
+  color: white;
+  font-size: 2rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #1e1b4b;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #6366f1;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  font-size: 2rem;
+}
+
+.formGroup {
+  text-align: left;
+  margin-bottom: 1.25rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #4338ca;
+  margin-bottom: 0.5rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e0e7ff;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.1);
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 0.875rem;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+  margin-top: 1rem;
+}
+
+.submitBtn:hover {
+  background: #6d28d9;
+  transform: translateY(-2px);
+}
+
+.error {
+  background: #fef2f2;
+  color: #dc2626;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.footer {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f3f4f6;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
